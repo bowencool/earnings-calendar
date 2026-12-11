@@ -1,0 +1,88 @@
+BEGIN:VCALENDAR
+X-WR-CALNAME:Earnings Calendar
+X-WR-RELCALID:earnings.calendar.earnings
+X-WR-CALDESC:Earnings dates for selected tickers.
+VERSION:2.0
+PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+DESCRIPTION:Ticker: NVO\nFiscal Qtr: 4\nEstimate EPS: 4.6282\nEst. Revenue: 80.36 B\nReport Time: After Market Close\nSource: Finnhub\nSource Symbol: NOVO B.CO
+DTEND:20270203T233000Z
+DTSTART:20270203T213000Z
+SUMMARY:NVO Q4 Earnings (After Market Close)
+UID:v1-7014c0590948e26ef1dd9a50af9d35809e991a7bf69f1ba1a9686c19c8b243e1@earnings.calendar.earnings
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Ticker: TSLA\nFiscal Qtr: 4\nEstimate EPS: 0.4716\nEst. Revenue: 29.43 B\nReport Time: After Market Close\nSource: Finnhub
+DTEND:20270126T233000Z
+DTSTART:20270126T213000Z
+SUMMARY:TSLA Q4 Earnings (After Market Close)
+UID:v1-d6e8f44959e6a4a2a0eda3c05335b1870a3ad2100c757fafb2abc22d05823d80@earnings.calendar.earnings
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Ticker: TSM\nFiscal Qtr: 4\nEstimate EPS: 33.4763\nEst. Revenue: 1.72 T\nReport Time: Before Market Open\nSource: Finnhub\nSource Symbol: 2330.TW
+DTEND:20270113T140000Z
+DTSTART:20270113T120000Z
+SUMMARY:TSM Q4 Earnings (Before Market Open)
+UID:v1-653a8d33198f7fbbabd2d65fa60b76c0353a88f037263386e64b96080c2eae14@earnings.calendar.earnings
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270202
+DESCRIPTION:Ticker: QCOM\nFiscal Qtr: 1\nEstimate EPS: 2.2992\nEst. Revenue: 11.04 B\nSource: Finnhub
+SUMMARY:QCOM Q1 Earnings
+UID:v1-c7e929ce1c1cda7e7e9badfbc645d2da975cae6ee6d1cad03d8a05561b53499c@earnings.calendar.earnings
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Ticker: KO\nFiscal Qtr: 4\nEstimate EPS: 0.6267\nEst. Revenue: 11.61 B\nReport Time: After Market Close\nSource: Finnhub
+DTEND:20270208T233000Z
+DTSTART:20270208T213000Z
+SUMMARY:KO Q4 Earnings (After Market Close)
+UID:v1-6cddd3c8621298e573fe6a7b05c3a61ec963aea79350a0e4ab5d3a148026e734@earnings.calendar.earnings
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Ticker: META\nFiscal Qtr: 4\nEstimate EPS: 8.5502\nEst. Revenue: 76.73 B\nReport Time: After Market Close\nSource: Finnhub
+DTEND:20270126T233000Z
+DTSTART:20270126T213000Z
+SUMMARY:META Q4 Earnings (After Market Close)
+UID:v1-db692a38b11ad5f8d610cc1657f92238c516a9f59c629c3c6d089c8f03a99bb4@earnings.calendar.earnings
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270126
+DESCRIPTION:Ticker: MSFT\nFiscal Qtr: 2\nEstimate EPS: 4.9621\nEst. Revenue: 98.63 B\nSource: Finnhub
+SUMMARY:MSFT Q2 Earnings
+UID:v1-f3401682881cb5654cb7ef8c47d14a265ab891f32bd066dd37a221a141d83d53@earnings.calendar.earnings
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Ticker: GOOGL\nFiscal Qtr: 4\nEstimate EPS: 3.2257\nEst. Revenue: 146.46 B\nReport Time: After Market Close\nSource: Finnhub
+DTEND:20270202T233000Z
+DTSTART:20270202T213000Z
+SUMMARY:GOOGL Q4 Earnings (After Market Close)
+UID:v1-46fabb008801b1f45c9cc20f3e6c871ea37455dbdff42b6ff0f193798841870a@earnings.calendar.earnings
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Ticker: AMD\nFiscal Qtr: 4\nEstimate EPS: 2.9756\nEst. Revenue: 17.22 B\nReport Time: After Market Close\nSource: Finnhub
+DTEND:20270201T233000Z
+DTSTART:20270201T213000Z
+SUMMARY:AMD Q4 Earnings (After Market Close)
+UID:v1-cd66d955ea81a6f9940e61cd48d6ad111f31cc9aa909e2d8d65665dcb5c0d22b@earnings.calendar.earnings
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270127
+DESCRIPTION:Ticker: AAPL\nFiscal Qtr: 1\nEstimate EPS: 2.9581\nEst. Revenue: 159.45 B\nSource: Finnhub
+SUMMARY:AAPL Q1 Earnings
+UID:v1-b1e12bdb89a721a703446f57242851843218285cb0331b5a6ce506048a9fb56b@earnings.calendar.earnings
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Ticker: INTC\nFiscal Qtr: 4\nEstimate EPS: 0.2541\nEst. Revenue: 15.85 B\nReport Time: After Market Close\nSource: Finnhub
+DTEND:20270120T233000Z
+DTSTART:20270120T213000Z
+SUMMARY:INTC Q4 Earnings (After Market Close)
+UID:v1-7fd480b2e654c2b49ba0c582e81d96e8e28079698534e57378b6c1e2a7697b4e@earnings.calendar.earnings
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Ticker: AMZN\nFiscal Qtr: 4\nEstimate EPS: 2.4431\nEst. Revenue: 249.94 B\nReport Time: After Market Close\nSource: Finnhub
+DTEND:20270203T233000Z
+DTSTART:20270203T213000Z
+SUMMARY:AMZN Q4 Earnings (After Market Close)
+UID:v1-bc69b2e29231873244724bfdd7fe29d95953b7caeb477989fa8331ee241c68dd@earnings.calendar.earnings
+END:VEVENT
+END:VCALENDAR
